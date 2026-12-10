@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saját Weboldal | Bemutatkozás</title>
+  <style>
+    :root {
+      --bg: #faf8f9;
+      --surface: #ffffff;
+      --text: #1f1d24;
+      --muted: #655f73;
+      --accent: #b85d85;
+      --accent-dark: #98466a;
+      --border: #ebe4e8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 68px;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.15rem;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .hero {
+      padding: 88px 0 72px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: var(--accent-dark);
+    }
+
+    section {
+      padding: 64px 0;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      margin-bottom: 28px;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 1.15rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .contact-box {
+      max-width: 560px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+    }
+
+    .field {
+      margin-bottom: 16px;
+    }
+
+    .field label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 500;
+      font-size: 0.92rem;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    .status-msg {
+      margin-top: 12px;
+      font-size: 0.92rem;
+      color: var(--accent-dark);
+      min-height: 20px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      background: var(--surface);
+    }
+
+    @media (max-width: 640px) {
+      .nav-links {
+        gap: 14px;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">Márkanév</a>
+      <ul class="nav-links">
+        <li><a href="#szolgaltatasok">Szolgáltatások</a></li>
+        <li><a href="#rolam">Rólam</a></li>
+        <li><a href="#kapcsolat">Kapcsolat</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Letisztult weboldal, egyedi arculattal</h1>
+        <p>
+          Ide kerül a rövid, lényegretörő bemutatkozás: kinek segítesz, mit kínálsz,
+          és hogyan tudnak veled kapcsolatba lépni az érdeklődők.
+        </p>
+        <a class="btn" href="#kapcsolat">Ajánlatot kérek</a>
+      </div>
+    </section>
+
+    <section id="szolgaltatasok">
+      <div class="container">
+        <h2 class="section-title">Szolgáltatások</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>1. Szolgáltatás</h3>
+            <p>Rövid leírás arról, mit tartalmaz ez a csomag vagy lehetőség, és milyen értéket ad.</p>
+          </article>
+          <article class="card">
+            <h3>2. Szolgáltatás</h3>
+            <p>Rövid leírás a második fő irányról, egyértelmű és könnyen átlátható formában.</p>
+          </article>
+          <article class="card">
+            <h3>3. Szolgáltatás</h3>
+            <p>Rövid leírás a harmadik elemről, akár egyedi igényekre szabott megoldásként.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="rolam">
+      <div class="container">
+        <h2 class="section-title">Rólam</h2>
+        <div class="card" style="max-width: 720px; margin: 0 auto; text-align: center;">
+          <p>
+            Írj ide néhány mondatot a tapasztalatodról, a szemléletedről és arról, miért
+            érdemes veled dolgozni. Később ide könnyen beillesztheted a jogi linkeket is
+            (Adatkezelési tájékoztató, Impresszum).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kapcsolat">
+      <div class="container">
+        <h2 class="section-title">Kapcsolat</h2>
+        <div class="contact-box">
+          <form id="contactForm">
+            <div class="field">
+              <label for="name">Név</label>
+              <input id="name" name="name" type="text" required placeholder="Teljes név" />
+            </div>
+            <div class="field">
+              <label for="email">E-mail cím</label>
+              <input id="email" name="email" type="email" required placeholder="nev@pelda.hu" />
+            </div>
+            <div class="field">
+              <label for="message">Üzenet</label>
+              <textarea id="message" name="message" rows="4" required placeholder="Írd le röviden, miben segíthetek..."></textarea>
+            </div>
+            <button class="btn" type="submit">Üzenet küldése</button>
+            <div class="status-msg" id="statusMsg"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Márkanév. Minden jog fenntartva.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const form = document.getElementById("contactForm");
+    const statusMsg = document.getElementById("statusMsg");
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      statusMsg.textContent = "Köszönöm az üzenetet! (Éles működéshez kösd be a formot pl. Formspree-vel vagy saját backenddel.)";
+      form.reset();
+    });
+  </script>
+</body>
+</html>
