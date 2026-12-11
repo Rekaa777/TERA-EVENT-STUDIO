@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1.0" /><meta name="description" content="TERA Event Studio csomagajánlatai és irányárai" /><title>Árlista | TERA EVENT STUDIO</title><link rel="stylesheet" href="style.css" /></head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="TERA EVENT STUDIO főoldal"><img src="logo-transparent.png" alt="TERA EVENT STUDIO" /></a>
+      <nav aria-label="Fő navigáció"><ul class="nav-links">
+          <li><a href="szolgaltatasok.html">Szolgáltatások</a></li>
+          <li><a href="arlista.html" class="active">Árlista</a></li>
+          <li><a href="portfolio.html">Portfólió</a></li>
+          <li><a href="rolam.html">Rólam</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+        </ul></nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero"><div class="container"><h1>Árlista</h1><p>A mintacsomagok tájékoztató jellegűek; a végső ajánlatot az esemény mérete, helyszíne és igényei alapján készítjük el.</p></div></section>
+    <section><div class="container"><div class="grid price-grid"><article class="card card-accent"><h2>Alapcsomag</h2><p class="price">150 000 Ft-tól</p><p>Rendezvénytanácsadás, részletes ötletbörze, költségtervezés és ajánlott szolgáltatók listája.</p></article><article class="card card-accent featured"><h2>Teljes szervezés</h2><p class="price">450 000 Ft-tól</p><p>Komplett koncepció, helyszín- és szolgáltatókeresés, részletes menedzsment és teljes lebonyolítás.</p></article><article class="card card-accent"><h2>Egyedi együttműködés</h2><p class="price">Egyedi ajánlat</p><p>Hosszú távú vendéglátóhelyi, céges vagy többrésztvevős rendezvényekre szabott árazás.</p></article></div></div></section>
+  </main>
+  <footer><div class="container">© <span id="year"></span> TERA EVENT STUDIO. Minden jog fenntartva.</div></footer>
+  <script>
+    document.getElementById("year").textContent=new Date().getFullYear();
+    const form=document.getElementById("contactForm");
+    if(form){form.addEventListener("submit",e=>{e.preventDefault();document.getElementById("statusMsg").textContent="Köszönjük az üzenetet! (Éles működéshez kapcsolj hozzá Formspree-t vagy saját backendet.)";form.reset();})}
+  </script>
+</body>
+</html>
