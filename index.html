@@ -124,7 +124,7 @@
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(6, minmax(0, 1fr));
       gap: 20px;
     }
 
@@ -133,6 +133,12 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 24px;
+      grid-column: span 2;
+    }
+
+    .card:nth-child(4),
+    .card:nth-child(5) {
+      grid-column: span 3;
     }
 
     .card h3 {
@@ -196,6 +202,32 @@
         gap: 14px;
         font-size: 0.9rem;
       }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card,
+      .card:nth-child(4),
+      .card:nth-child(5) {
+        grid-column: 1;
+      }
+    }
+
+    @media (min-width: 641px) and (max-width: 900px) {
+      .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .card,
+      .card:nth-child(4),
+      .card:nth-child(5) {
+        grid-column: auto;
+      }
+
+      .card:last-child {
+        grid-column: 1 / -1;
+      }
     }
   </style>
 </head>
@@ -230,16 +262,24 @@
         <h2 class="section-title">Szolgáltatások</h2>
         <div class="grid">
           <article class="card">
-            <h3>1. Szolgáltatás</h3>
-            <p>Rövid leírás arról, mit tartalmaz ez a csomag vagy lehetőség, és milyen értéket ad.</p>
+            <h3>Esküvőszervezés</h3>
+            <p>Személyre szabott esküvőszervezés a koncepciótól a nagy nap zökkenőmentes lebonyolításáig, hogy a pár valóban csak az élményekre és egymásra figyelhessen.</p>
           </article>
           <article class="card">
-            <h3>2. Szolgáltatás</h3>
-            <p>Rövid leírás a második fő irányról, egyértelmű és könnyen átlátható formában.</p>
+            <h3>Céges rendezvényszervezés</h3>
+            <p>Céges vacsorák, csapatépítők, év végi események és ügyféltalálkozók profi tervezése és koordinálása, a márka hangulatához és céljaihoz illesztve.</p>
           </article>
           <article class="card">
-            <h3>3. Szolgáltatás</h3>
-            <p>Rövid leírás a harmadik elemről, akár egyedi igényekre szabott megoldásként.</p>
+            <h3>Magánrendezvény-szervezés</h3>
+            <p>Családi ünnepek, születésnapok, évfordulók és baráti összejövetelek szervezése ötletektől a megvalósításig, stresszmentesen és egyedi hangulattal.</p>
+          </article>
+          <article class="card">
+            <h3>Rendezvénytanácsadás</h3>
+            <p>Iránymutatás, koncepcióalkotás, költségtervezés és gyakorlati segítség azoknak, akik maguk szeretnék kézben tartani a szervezést, de biztos szakmai kapaszkodóra vágynak.</p>
+          </article>
+          <article class="card">
+            <h3>Hosszú távú együttműködés vendéglátóhelyeknek</h3>
+            <p>Folyamatos, hosszú távú rendezvényszervezői partnerség kávézóknak, éttermeknek és vendéglátóhelyeknek. Visszatérő tematikus estek, szezonális programok, kóstolók és közösségi események tervezése és koordinálása, amelyek növelik a vendégforgalmat és erősítik a hely törzsvendégkörét.</p>
           </article>
         </div>
       </div>
