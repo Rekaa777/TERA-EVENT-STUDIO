@@ -290,7 +290,7 @@
     const statusMsg = document.getElementById("statusMsg");
 
     form.addEventListener("submit", (e) => {
-      e.preventEvent();
+      e.preventDefault();
       statusMsg.textContent = "Köszönöm az üzenetet! (Éles működéshez kösd be a formot pl. Formspree-vel vagy saját backenddel.)";
       form.reset();
     });
