@@ -50,10 +50,16 @@
     }
 
     .brand {
-      font-weight: 700;
-      font-size: 1.15rem;
+      display: flex;
+      align-items: center;
       text-decoration: none;
       color: var(--text);
+    }
+
+    .brand img {
+      height: 52px;
+      width: auto;
+      object-fit: contain;
     }
 
     .nav-links {
@@ -196,7 +202,7 @@
 <body>
   <header>
     <div class="container nav">
-      <a class="brand" href="#">TERA EVENT STUDIO</a>
+      <a class="brand" href="#" aria-label="TERA EVENT STUDIO"><img src="logo.jpg" alt="TERA EVENT STUDIO" /></a>
       <ul class="nav-links">
         <li><a href="#szolgaltatasok">Szolgáltatások</a></li>
         <li><a href="#rolam">Rólam</a></li>
