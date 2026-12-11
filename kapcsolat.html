@@ -1,24 +1,107 @@
 <!DOCTYPE html>
 <html lang="hu">
-<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1.0" /><meta name="description" content="Ajánlatkérés a TERA Event Studio számára" /><title>Kapcsolat | TERA EVENT STUDIO</title><link rel="stylesheet" href="style.css" /></head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vedd fel a kapcsolatot a TERA Event Studio-val rendezvényed megtervezéséhez." />
+  <title>Kapcsolat | TERA EVENT STUDIO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
 <body>
   <header>
     <div class="container nav">
-      <a class="brand" href="index.html" aria-label="TERA EVENT STUDIO főoldal"><img src="logo-transparent.png" alt="TERA EVENT STUDIO" /></a>
-      <nav aria-label="Fő navigáció"><ul class="nav-links">
+      <a class="brand" href="index.html" aria-label="TERA EVENT STUDIO főoldal">
+        <img src="logo-transparent.png" alt="TERA EVENT STUDIO" />
+      </a>
+      <nav aria-label="Fő navigáció">
+        <ul class="nav-links">
           <li><a href="index.html">Főoldal</a></li>
           <li><a href="szolgaltatasok.html">Szolgáltatások</a></li>
           <li><a href="arlista.html">Árlista</a></li>
           <li><a href="portfolio.html">Portfólió</a></li>
           <li><a href="rolam.html">Rólam</a></li>
           <li><a href="kapcsolat.html" class="active">Kapcsolat</a></li>
-        </ul></nav>
+        </ul>
+      </nav>
     </div>
   </header>
+
   <main>
-    <section class="page-hero"><div class="container"><h1>Kapcsolat</h1><p>Mesélj az eseményedről, és megtervezjük a következő lépéseket együtt.</p></div></section>
-    <section><div class="container"><div class="contact-layout"><aside class="contact-details"><h2>Elérhetőségek</h2><p><strong>E-mail:</strong> <a href="mailto:info@teraeventstudio.hu">info@teraeventstudio.hu</a></p><p><strong>Telefon:</strong> <a href="tel:+36300000000">+36 30 000 0000</a></p><p><strong>Terület:</strong> Magyarország és egyedi egyeztetéssel külföldi helyszínek</p></aside><div class="contact-box"><form id="contactForm"><div class="field"><label for="name">Név</label><input id="name" name="name" type="text" required placeholder="Teljes név" /></div><div class="field"><label for="email">E-mail cím</label><input id="email" name="email" type="email" required placeholder="nev@pelda.hu" /></div><div class="field"><label for="eventType">Rendezvény típusa</label><input id="eventType" name="eventType" type="text" placeholder="Esküvő, céges rendezvény, stb." /></div><div class="field"><label for="message">Üzenet</label><textarea id="message" name="message" rows="5" required placeholder="Írd le röviden az elképzeléseidet..."></textarea></div><button class="btn" type="submit">Ajánlatot kérek</button><div class="status-msg" id="statusMsg"></div></form></div></div></div></section>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Kapcsolat</h1>
+        <p>Ha kérdésed van, eseményt tervezel vagy egyeztetnél, keress bizalommal az alábbi elérhetőségeken vagy az üzenetküldő űrlapon.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container contact-layout">
+        <aside class="contact-details">
+          <h2>Közvetlen elérhetőségek</h2>
+          <div class="contact-methods">
+            <article class="contact-method">
+              <h3>E-mail</h3>
+              <a href="mailto:tera.eventstudio@gmail.com">tera.eventstudio@gmail.com</a>
+            </article>
+            <article class="contact-method">
+              <h3>Telefon</h3>
+              <a href="tel:+36705397080">+36 70 539 7080</a>
+            </article>
+            <article class="contact-method">
+              <h3>Instagram</h3>
+              <a href="https://www.instagram.com/tera.eventstudio/" target="_blank" rel="noopener noreferrer">@tera.eventstudio</a>
+            </article>
+            <article class="contact-method">
+              <h3>Facebook</h3>
+              <a href="https://www.facebook.com/profile.php?id=61591527547720" target="_blank" rel="noopener noreferrer">TERA Event Studio</a>
+            </article>
+          </div>
+        </aside>
+
+        <div class="contact-box">
+          <h2>Üzenetküldés</h2>
+          <p>Töltsd ki az űrlapot, és az üzenet a levelezőprogramodban nyílik meg előkészítve.</p>
+          <form id="contactForm">
+            <div class="field">
+              <label for="name">Név</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="email">E-mail-cím</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="field">
+              <label for="phone">Telefonszám <span>(opcionális)</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" />
+            </div>
+            <div class="field">
+              <label for="eventType">Esemény típusa / téma</label>
+              <select id="eventType" name="eventType" required>
+                <option value="" selected disabled>Válassz témát</option>
+                <option value="Esküvő">Esküvő</option>
+                <option value="Céges rendezvény">Céges rendezvény</option>
+                <option value="Magánrendezvény">Magánrendezvény</option>
+                <option value="Rendezvénytanácsadás">Rendezvénytanácsadás</option>
+                <option value="Vendéglátóhelyi együttműködés">Vendéglátóhelyi együttműködés</option>
+                <option value="Egyéb">Egyéb</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Üzenet</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <div class="privacy-consent">
+              <input id="privacyConsent" name="privacyConsent" type="checkbox" value="yes" required />
+              <label for="privacyConsent">Elolvastam és elfogadom az <a href="adatkezelesi-tajekoztato.pdf" target="_blank" rel="noopener">Adatkezelési tájékoztatót</a>.</label>
+            </div>
+            <button class="btn" type="submit">Üzenet küldése</button>
+            <p class="form-note">Az elküldéshez a megnyíló levelezőprogramban nyomd meg a Küldés gombot.</p>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
+
   <footer>
     <div class="container footer-container">
       <div class="footer-main">
@@ -45,9 +128,25 @@
       </div>
     </div>
   </footer>
+
   <script>
-    const form=document.getElementById("contactForm");
-    if(form){form.addEventListener("submit",e=>{e.preventDefault();document.getElementById("statusMsg").textContent="Köszönjük az üzenetet! (Éles működéshez kapcsolj hozzá Formspree-t vagy saját backendet.)";form.reset();})}
+    const contactForm = document.getElementById("contactForm");
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const formData = new FormData(contactForm);
+      const subject = `Kapcsolatfelvétel – ${formData.get("eventType")}`;
+      const body = [
+        `Név: ${formData.get("name")}`,
+        `E-mail: ${formData.get("email")}`,
+        `Telefonszám: ${formData.get("phone") || "Nem adta meg"}`,
+        `Esemény típusa / téma: ${formData.get("eventType")}`,
+        "",
+        "Üzenet:",
+        formData.get("message"),
+      ].join("\n");
+      window.location.href = `mailto:tera.eventstudio@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
   </script>
 </body>
 </html>
