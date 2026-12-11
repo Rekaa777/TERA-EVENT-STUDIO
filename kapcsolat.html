@@ -85,7 +85,8 @@
         <div class="contact-box" data-reveal>
           <h2>Üzenetküldés</h2>
           <p>Töltsd ki az űrlapot, és az üzenet a levelezőprogramodban nyílik meg előkészítve.</p>
-          <form id="contactForm">
+          <form id="contactForm" action="https://formsubmit.co/tera.eventstudio@gmail.com" method="POST" data-ajax-endpoint="https://formsubmit.co/ajax/tera.eventstudio@gmail.com" data-form-handler data-success-message="Köszönjük a megkeresést! Hamarosan jelentkezünk.">
+            <input type="hidden" name="_subject" value="TERA Event Studio – Kapcsolat" />
             <div class="field">
               <label for="name">Név</label>
               <input id="name" name="name" type="text" autocomplete="name" required />
@@ -115,11 +116,12 @@
               <textarea id="message" name="message" rows="5" required></textarea>
             </div>
             <div class="privacy-consent">
-              <input id="privacyConsent" name="privacyConsent" type="checkbox" value="yes" required />
+              <input id="privacyConsent" name="privacyConsent" type="checkbox" value="Elfogadom az Adatkezelési tájékoztatót" required />
               <label for="privacyConsent">Elolvastam és elfogadom az <a href="adatkezelesi-tajekoztato.pdf" target="_blank" rel="noopener">Adatkezelési tájékoztatót</a>.</label>
             </div>
             <button class="btn" type="submit">Üzenet küldése</button>
-            <p class="form-note">Az elküldéshez a megnyíló levelezőprogramban nyomd meg a Küldés gombot.</p>
+            <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
+            <p class="form-note">Az üzenet továbbítása a FormSubmit külső űrlapkezelőn keresztül történik.</p>
           </form>
         </div>
       </div>
@@ -154,25 +156,7 @@
     </div>
   </footer>
 
-  <script>
-    const contactForm = document.getElementById("contactForm");
-    contactForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-
-      const formData = new FormData(contactForm);
-      const subject = `Kapcsolatfelvétel – ${formData.get("eventType")}`;
-      const body = [
-        `Név: ${formData.get("name")}`,
-        `E-mail: ${formData.get("email")}`,
-        `Telefonszám: ${formData.get("phone") || "Nem adta meg"}`,
-        `Esemény típusa / téma: ${formData.get("eventType")}`,
-        "",
-        "Üzenet:",
-        formData.get("message"),
-      ].join("\n");
-      window.location.href = `mailto:tera.eventstudio@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    });
-  </script>
+  <script src="forms.js" defer></script>
   <script src="site.js" defer></script>
 </body>
 </html>

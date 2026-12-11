@@ -93,7 +93,8 @@
           <h2>Kérj személyre szabott ajánlatot!</h2>
           <p>Válaszd ki a rendezvény típusát, add meg a tervezett keretet és írd le az elképzeléseidet – hamarosan felveszem veled a kapcsolatot!</p>
 
-          <form id="contactForm">
+          <form id="quoteForm" action="https://formsubmit.co/tera.eventstudio@gmail.com" method="POST" data-ajax-endpoint="https://formsubmit.co/ajax/tera.eventstudio@gmail.com" data-form-handler data-success-message="Köszönjük az ajánlatkérést! Hamarosan jelentkezünk.">
+            <input type="hidden" name="_subject" value="TERA Event Studio – Ajánlatkérés" />
             <div class="field">
               <label for="name">Név *</label>
               <input id="name" name="name" type="text" required placeholder="Teljes név" />
@@ -132,8 +133,14 @@
               <textarea id="message" name="message" rows="5" placeholder="Írd le röviden a tervezett létszámot, helyszínt és a legfontosabb elképzeléseidet..."></textarea>
             </div>
 
+            <div class="privacy-consent">
+              <input id="quotePrivacyConsent" name="privacyConsent" type="checkbox" value="Elfogadom az Adatkezelési tájékoztatót" required />
+              <label for="quotePrivacyConsent">Elolvastam és elfogadom az <a href="adatkezelesi-tajekoztato.pdf" target="_blank" rel="noopener">Adatkezelési tájékoztatót</a>.</label>
+            </div>
+
             <button class="btn" type="submit">Ajánlatkérés küldése</button>
-            <div class="status-msg" id="statusMsg" role="status" aria-live="polite"></div>
+            <p class="form-note">Az űrlap adatait a FormSubmit külső űrlapkezelő továbbítja.</p>
+            <p class="form-status" id="quoteStatus" role="status" aria-live="polite"></p>
           </form>
         </div>
       </div>
@@ -168,17 +175,7 @@
     </div>
   </footer>
 
-  <script>
-    const form = document.getElementById("contactForm");
-    if (form) {
-      form.addEventListener("submit", (event) => {
-        event.preventDefault();
-        document.getElementById("statusMsg").textContent =
-          "Köszönjük az ajánlatkérést! Éles működéshez kapcsolj hozzá űrlapszolgáltatást vagy saját backendet.";
-        form.reset();
-      });
-    }
-  </script>
+  <script src="forms.js" defer></script>
   <script src="site.js" defer></script>
 </body>
 </html>
