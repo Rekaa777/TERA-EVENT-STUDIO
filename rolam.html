@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1.0" /><meta name="description" content="A TERA Event Studio bemutatkozása" /><title>Rólam | TERA EVENT STUDIO</title><link rel="stylesheet" href="style.css" /></head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="TERA EVENT STUDIO főoldal"><img src="logo-transparent.png" alt="TERA EVENT STUDIO" /></a>
+      <nav aria-label="Fő navigáció"><ul class="nav-links">
+          <li><a href="szolgaltatasok.html">Szolgáltatások</a></li>
+          <li><a href="arlista.html">Árlista</a></li>
+          <li><a href="portfolio.html">Portfólió</a></li>
+          <li><a href="rolam.html" class="active">Rólam</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+        </ul></nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero"><div class="container"><h1>Rólam</h1></div></section>
+    <section><div class="container"><article class="card about-card"><h2>TERA Event Studio</h2><p>A TERA Event Studio küldetése, hogy minden rendezvényből valódi, személyes élmény legyen: gondosan megtervezve, nyugodtan lebonyolítva és a résztvevőkre szabva.</p><p>Az esküvőktől a céges eseményeken át a családi ünnepekig és hosszú távú vendéglátóhelyi együttműködésekig hitvallásunk az empatikus kommunikáció, a letisztult koncepció és a precíz kivitelezés.</p><p>Itt írhatod majd a saját szakmai történetedet, tapasztalataidat és azokat az értékeket, amelyekhez a TERA Event Studio a munkájában igazodik.</p></article></div></section>
+  </main>
+  <footer><div class="container">© <span id="year"></span> TERA EVENT STUDIO. Minden jog fenntartva.</div></footer>
+  <script>
+    document.getElementById("year").textContent=new Date().getFullYear();
+    const form=document.getElementById("contactForm");
+    if(form){form.addEventListener("submit",e=>{e.preventDefault();document.getElementById("statusMsg").textContent="Köszönjük az üzenetet! (Éles működéshez kapcsolj hozzá Formspree-t vagy saját backendet.)";form.reset();})}
+  </script>
+</body>
+</html>
