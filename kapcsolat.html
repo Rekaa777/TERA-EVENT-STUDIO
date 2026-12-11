@@ -27,16 +27,20 @@
   </header>
 
   <main>
-    <section class="page-hero">
-      <div class="container">
+    <section class="page-hero section--wash">
+      <div class="container" data-reveal>
+        <p class="eyebrow">Kérdezz, tervezzünk együtt</p>
         <h1>Kapcsolat</h1>
         <p>Ha kérdésed van, eseményt tervezel vagy egyeztetnél, keress bizalommal az alábbi elérhetőségeken vagy az üzenetküldő űrlapon.</p>
       </div>
     </section>
 
-    <section>
+    <section class="section--paper">
       <div class="container contact-layout">
-        <aside class="contact-details">
+        <aside class="contact-details" data-reveal>
+          <figure class="contact-photo photo-frame">
+            <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Hangulatos esti rendezvény meleg fényekkel" width="1000" height="650" loading="lazy" decoding="async" />
+          </figure>
           <h2>Közvetlen elérhetőségek</h2>
           <div class="contact-methods">
             <a class="contact-method" href="mailto:tera.eventstudio@gmail.com">
@@ -78,7 +82,7 @@
           </div>
         </aside>
 
-        <div class="contact-box">
+        <div class="contact-box" data-reveal>
           <h2>Üzenetküldés</h2>
           <p>Töltsd ki az űrlapot, és az üzenet a levelezőprogramodban nyílik meg előkészítve.</p>
           <form id="contactForm">
@@ -168,5 +172,6 @@
       window.location.href = `mailto:tera.eventstudio@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   </script>
+  <script src="site.js" defer></script>
 </body>
 </html>
