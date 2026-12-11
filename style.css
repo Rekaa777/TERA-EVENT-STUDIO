@@ -119,3 +119,9 @@ footer{padding:32px 0 16px;color:var(--text);background:linear-gradient(135deg,#
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+.policy-card{max-width:860px;margin:0 auto;padding:clamp(24px,4vw,40px)}
+.policy-card h2{margin:24px 0 8px;font-size:1.2rem}
+.policy-card h2:first-child{margin-top:0}
+.policy-card p{color:var(--muted)}
+.policy-card p+p{margin-top:12px}
+.policy-card a{color:var(--accent-dark);font-weight:650}
