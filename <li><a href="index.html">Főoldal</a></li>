@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A TERA Event Studio személyre szabott esküvőket, céges és magánrendezvényeket, valamint közösségi eseményeket tervez és szervez." />
+  <title>Főoldal | TERA EVENT STUDIO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="TERA EVENT STUDIO főoldal">
+        <img src="logo-transparent.png" alt="TERA EVENT STUDIO" />
+      </a>
+      <nav aria-label="Fő navigáció">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active" aria-current="page">Főoldal</a></li>
+          <li><a href="szolgaltatasok.html">Szolgáltatások</a></li>
+          <li><a href="arlista.html">Árlista</a></li>
+          <li><a href="portfolio.html">Portfólió</a></li>
+          <li><a href="rolam.html">Rólam</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Rendezvények, amelyek igazán rólatok szólnak</h1>
+        <p>A TERA Event Studio személyre szabott rendezvényeket szervez szívvel-lélekkel. Az első közös ötlettől az utolsó apró részletig figyelek arra, hogy az alkalom valóban rólatok szóljon – nektek pedig csak az élményre kelljen figyelnetek.</p>
+        <a class="btn" href="kapcsolat.html">Ajánlatot kérek</a>
+        <a class="btn btn-outline" href="szolgaltatasok.html">Szolgáltatások megtekintése</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Miben segít a TERA Event Studio?</h2>
+        <div class="grid preview-grid">
+          <article class="card card-accent">
+            <h3>Esküvőszervezés</h3>
+            <p>A közös koncepciótól a nagy nap részleteinek összehangolásáig, hogy minden pillanat a ti történeteteket mesélje.</p>
+          </article>
+          <article class="card card-accent">
+            <h3>Céges rendezvényszervezés</h3>
+            <p>Céges vacsorák, csapatépítők és partneresemények a márka hangulatához és céljaihoz igazítva.</p>
+          </article>
+          <article class="card card-accent">
+            <h3>Magánrendezvény-szervezés</h3>
+            <p>Születésnapok, évfordulók és családi ünnepek személyes hangulattal, az ötlettől a megvalósításig.</p>
+          </article>
+          <article class="card card-accent">
+            <h3>Rendezvénytanácsadás</h3>
+            <p>Koncepcióalkotás, költségtervezés és szakmai iránymutatás, hogy magabiztosan haladhass a szervezéssel.</p>
+          </article>
+          <article class="card card-accent">
+            <h3>Hosszú távú együttműködés vendéglátóhelyeknek</h3>
+            <p>Visszatérő tematikus estek és szezonális programok, amelyek közösséget építenek és új vendégeket szólítanak meg.</p>
+          </article>
+        </div>
+        <p style="text-align:center;margin-top:26px"><a class="btn" href="szolgaltatasok.html">Tovább a részletekhez</a></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Miért válassz engem?</h2>
+        <div class="grid preview-grid">
+          <article class="card">
+            <h3>Személyre szabott figyelem</h3>
+            <p>Meghallgatom az elképzeléseiteket, és a közös tervezés minden lépésében a ti igényeitekre figyelek.</p>
+          </article>
+          <article class="card">
+            <h3>Precíz, átlátható tervezés</h3>
+            <p>Átgondolt ütemezéssel és folyamatos egyeztetéssel segítek, hogy mindig tisztán lássátok a következő lépést.</p>
+          </article>
+          <article class="card">
+            <h3>Egyedi vizuális harmónia</h3>
+            <p>A helyszín, a dekoráció és a program részletei egységes hangulatot teremtenek, ami emlékezetessé teszi az eseményt.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="card card-accent featured about-card">
+          <h2 class="section-title">Tervezzük meg együtt a következő emléketeket!</h2>
+          <p>Oszd meg velem az elképzeléseiteket, és készítsünk belőlük személyre szabott, gondosan megtervezett rendezvényt.</p>
+          <p style="margin-top:22px"><a class="btn" href="kapcsolat.html">Ajánlatot kérek</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> TERA EVENT STUDIO. Minden jog fenntartva.</div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
