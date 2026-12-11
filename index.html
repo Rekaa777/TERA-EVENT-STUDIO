@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Saját Weboldal | Bemutatkozás</title>
+  <title>TERA EVENT STUDIO | Rendezvényszervezés</title>
   <style>
     :root {
       --bg: #FFD9E3;
@@ -210,9 +210,9 @@
       <div class="container">
         <h1>Letisztult weboldal, egyedi arculattal</h1>
         <p>
-          Teljes körű rendezvényszervezés és kreatív megvalósítás magánszemélyeknek, 
-          családoknak és helyi közösségeknek. Friss lendülettel, precíz tervezéssel és 
-          egyedi megoldásokkal gondoskodunk arról, hogy az eseményed pontosan olyan legyen, 
+          Teljes körű rendezvényszervezés és kreatív megvalósítás magánszemélyeknek,
+          családoknak és helyi közösségeknek. Friss lendülettel, precíz tervezéssel és
+          egyedi megoldásokkal gondoskodunk arról, hogy az eseményed pontosan olyan legyen,
           amilyennek megálmodtad. Lépj velünk kapcsolatba ajánlatkérő űrlapunkon keresztül, és tervezzük meg a következő rendezvényedet!
         </p>
         <a class="btn" href="#kapcsolat">Ajánlatot kérek</a>
@@ -290,7 +290,7 @@
     const statusMsg = document.getElementById("statusMsg");
 
     form.addEventListener("submit", (e) => {
-      e.preventDefault();
+      e.preventEvent();
       statusMsg.textContent = "Köszönöm az üzenetet! (Éles működéshez kösd be a formot pl. Formspree-vel vagy saját backenddel.)";
       form.reset();
     });
