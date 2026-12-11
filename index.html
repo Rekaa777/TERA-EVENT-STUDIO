@@ -1,28 +1,87 @@
 <!DOCTYPE html>
 <html lang="hu">
-<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1.0" /><meta name="description" content="Rendezvényszervezés esküvőkre, céges és magáneseményekre" /><title>Főoldal | TERA EVENT STUDIO</title><link rel="stylesheet" href="style.css" /></head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A TERA Event Studio személyre szabott esküvőket, céges és magánrendezvényeket, valamint közösségi eseményeket tervez és szervez." />
+  <title>Főoldal | TERA EVENT STUDIO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
 <body>
   <header>
     <div class="container nav">
-      <a class="brand" href="index.html" aria-label="TERA EVENT STUDIO főoldal"><img src="logo-transparent.png" alt="TERA EVENT STUDIO" /></a>
-      <nav aria-label="Fő navigáció"><ul class="nav-links">
+      <a class="brand" href="index.html" aria-label="TERA EVENT STUDIO főoldal">
+        <img src="logo-transparent.png" alt="TERA EVENT STUDIO" />
+      </a>
+      <nav aria-label="Fő navigáció">
+        <ul class="nav-links">
           <li><a href="szolgaltatasok.html">Szolgáltatások</a></li>
           <li><a href="arlista.html">Árlista</a></li>
           <li><a href="portfolio.html">Portfólió</a></li>
           <li><a href="rolam.html">Rólam</a></li>
           <li><a href="kapcsolat.html">Kapcsolat</a></li>
-        </ul></nav>
+        </ul>
+      </nav>
     </div>
   </header>
+
   <main>
-    <section class="hero"><div class="container"><h1>Események, amelyekben minden részlet széppé válik</h1><p>A TERA Event Studio esküvőket, céges és magánrendezvényeket, valamint hosszú távú vendéglátóhelyi együttműködéseket álmod és valósít meg személyre szabottan.</p><a class="btn" href="kapcsolat.html">Ajánlatot kérek</a></div></section>
-    <section><div class="container"><h2 class="section-title">Szolgáltatásaink röviden</h2><div class="grid preview-grid"><article class="card card-accent"><h3>Esküvőszervezés</h3><p>Teljes körű szervezés a koncepciótól a nagy nap zökkenőmentes lebonyolításáig.</p></article><article class="card card-accent"><h3>Céges rendezvények</h3><p>Márkaépítő vacsorák, csapatépítők és ügyfélesemények profi koordinálással.</p></article><article class="card card-accent"><h3>Magánünnepek</h3><p>Szívhez szóló szülinapok, évfordulók és családi összejövetelek egyedi hangulattal.</p></article></div><p style="text-align:center;margin-top:26px"><a class="btn" href="szolgaltatasok.html">Összes szolgáltatás</a></p></div></section>
+    <section class="hero">
+      <div class="container">
+        <h1>Rendezvények, amelyek igazán rólatok szólnak</h1>
+        <p>A TERA Event Studio személyre szabott eseményeket tervez és szervez: az első közös ötlettől az utolsó apró részletig, hogy nektek csak az élményre kelljen figyelnetek.</p>
+        <a class="btn" href="kapcsolat.html">Tervezzük meg együtt</a>
+        <a class="btn btn-outline" href="portfolio.html">Portfólió megtekintése</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Amiben segíthetünk</h2>
+        <div class="grid preview-grid">
+          <article class="card card-accent">
+            <h3>Esküvőszervezés</h3>
+            <p>Személyre szabott esküvőszervezés a koncepciótól a nagy nap zökkenőmentes lebonyolításáig.</p>
+          </article>
+          <article class="card card-accent">
+            <h3>Céges rendezvényszervezés</h3>
+            <p>Céges vacsorák, csapatépítők és ügyféltalálkozók a márka hangulatához igazítva.</p>
+          </article>
+          <article class="card card-accent">
+            <h3>Magánrendezvény-szervezés</h3>
+            <p>Születésnapok, évfordulók és családi ünnepek ötletektől a megvalósításig.</p>
+          </article>
+          <article class="card card-accent">
+            <h3>Vendéglátóhelyi együttműködés</h3>
+            <p>Visszatérő tematikus estek és szezonális programok kávézóknak, éttermeknek.</p>
+          </article>
+          <article class="card card-accent">
+            <h3>Rendezvénytanácsadás</h3>
+            <p>Koncepció, ötletelés és költségterv biztos szakmai támogatással.</p>
+          </article>
+          <article class="card card-accent">
+            <h3>Szezonális és közösségi események</h3>
+            <p>Egyedi hangulatú ünnepi és helyi programok az első ötlettől a gördülékeny megvalósításig.</p>
+          </article>
+        </div>
+        <p style="text-align:center;margin-top:26px"><a class="btn" href="szolgaltatasok.html">Összes szolgáltatás</a></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container about-card">
+        <h2 class="section-title">A részletekből lesz az emlék</h2>
+        <p>Figyelünk arra, hogy a helyszín, a hangulat és a program együtt mesélje el a ti történeteteket vagy képviselje a márkátokat.</p>
+        <p><a class="btn" href="kapcsolat.html">Beszéljünk az elképzeléseitekről</a></p>
+      </div>
+    </section>
   </main>
-  <footer><div class="container">© <span id="year"></span> TERA EVENT STUDIO. Minden jog fenntartva.</div></footer>
+
+  <footer>
+    <div class="container">© <span id="year"></span> TERA EVENT STUDIO. Minden jog fenntartva.</div>
+  </footer>
   <script>
-    document.getElementById("year").textContent=new Date().getFullYear();
-    const form=document.getElementById("contactForm");
-    if(form){form.addEventListener("submit",e=>{e.preventDefault();document.getElementById("statusMsg").textContent="Köszönjük az üzenetet! (Éles működéshez kapcsolj hozzá Formspree-t vagy saját backendet.)";form.reset();})}
+    document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
