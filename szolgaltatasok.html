@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1.0" /><meta name="description" content="TERA Event Studio rendezvény-szolgáltatásai" /><title>Szolgáltatások | TERA EVENT STUDIO</title><link rel="stylesheet" href="style.css" /></head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="TERA EVENT STUDIO főoldal"><img src="logo-transparent.png" alt="TERA EVENT STUDIO" /></a>
+      <nav aria-label="Fő navigáció"><ul class="nav-links">
+          <li><a href="szolgaltatasok.html" class="active">Szolgáltatások</a></li>
+          <li><a href="arlista.html">Árlista</a></li>
+          <li><a href="portfolio.html">Portfólió</a></li>
+          <li><a href="rolam.html">Rólam</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+        </ul></nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero"><div class="container"><h1>Szolgáltatások</h1><p>Az ötlet megszületésétől a gördülékeny lebonyolításig személyre szabott rendezvényszervezési támogatást kínálunk.</p></div></section>
+    <section><div class="container"><div class="grid services-grid">
+          <article class="card"><h3>Esküvőszervezés</h3><p>Személyre szabott esküvőszervezés a koncepciótól a nagy nap zökkenőmentes lebonyolításáig, hogy a pár valóban csak az élményekre és egymásra figyelhessen.</p></article>
+          <article class="card"><h3>Céges rendezvényszervezés</h3><p>Céges vacsorák, csapatépítők, év végi események és ügyféltalálkozók profi tervezése és koordinálása, a márka hangulatához és céljaihoz illesztve.</p></article>
+          <article class="card"><h3>Magánrendezvény-szervezés</h3><p>Családi ünnepek, születésnapok, évfordulók és baráti összejövetelek szervezése ötletektől a megvalósításig, stresszmentesen és egyedi hangulattal.</p></article>
+          <article class="card"><h3>Rendezvénytanácsadás</h3><p>Iránymutatás, koncepcióalkotás, költségtervezés és gyakorlati segítség azoknak, akik maguk szeretnék kézben tartani a szervezést, de biztos szakmai kapaszkodóra vágynak.</p></article>
+          <article class="card"><h3>Hosszú távú együttműködés vendéglátóhelyeknek</h3><p>Folyamatos, hosszú távú rendezvényszervezői partnerség kávézóknak, éttermeknek és vendéglátóhelyeknek. Visszatérő tematikus estek, szezonális programok, kóstolók és közösségi események tervezése és koordinálása, amelyek növelik a vendégforgalmat és erősítik a hely törzsvendégkörét.</p></article>
+        </div></div></section>
+  </main>
+  <footer><div class="container">© <span id="year"></span> TERA EVENT STUDIO. Minden jog fenntartva.</div></footer>
+  <script>
+    document.getElementById("year").textContent=new Date().getFullYear();
+    const form=document.getElementById("contactForm");
+    if(form){form.addEventListener("submit",e=>{e.preventDefault();document.getElementById("statusMsg").textContent="Köszönjük az üzenetet! (Éles működéshez kapcsolj hozzá Formspree-t vagy saját backendet.)";form.reset();})}
+  </script>
+</body>
+</html>
