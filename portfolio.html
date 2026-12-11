@@ -1,28 +1,55 @@
 <!DOCTYPE html>
 <html lang="hu">
-<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1.0" /><meta name="description" content="TERA Event Studio rendezvények és referencia munkák" /><title>Portfólió | TERA EVENT STUDIO</title><link rel="stylesheet" href="style.css" /></head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A TERA Event Studio folyamatosan bővülő portfóliója és rendezvényreferenciái." />
+  <title>Portfólió | TERA EVENT STUDIO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
 <body>
   <header>
     <div class="container nav">
-      <a class="brand" href="index.html" aria-label="TERA EVENT STUDIO főoldal"><img src="logo-transparent.png" alt="TERA EVENT STUDIO" /></a>
-      <nav aria-label="Fő navigáció"><ul class="nav-links">
+      <a class="brand" href="index.html" aria-label="TERA EVENT STUDIO főoldal">
+        <img src="logo-transparent.png" alt="TERA EVENT STUDIO" />
+      </a>
+      <nav aria-label="Fő navigáció">
+        <ul class="nav-links">
           <li><a href="szolgaltatasok.html">Szolgáltatások</a></li>
           <li><a href="arlista.html">Árlista</a></li>
           <li><a href="portfolio.html" class="active">Portfólió</a></li>
           <li><a href="rolam.html">Rólam</a></li>
           <li><a href="kapcsolat.html">Kapcsolat</a></li>
-        </ul></nav>
+        </ul>
+      </nav>
     </div>
   </header>
+
   <main>
-    <section class="page-hero"><div class="container"><h1>Portfólió</h1><p>Minta munkákból és referenciakártyákból válogattunk az eddigi rendezvénytípusainkból.</p></div></section>
-    <section><div class="container"><div class="grid gallery-grid"><article class="card"><div class="gallery-placeholder">Romantikus esküvő</div><div class="gallery-body"><h3>Pastell esküvői koncepció</h3><p>Különleges dekor, finom színek és személyes részletek.</p></div></article><article class="card"><div class="gallery-placeholder">Céges vacsora</div><div class="gallery-body"><h3>Brandest</h3><p>A márka értékeit tükröző elegáns céges rendezvény.</p></div></article><article class="card"><div class="gallery-placeholder">Születésnap</div><div class="gallery-body"><h3>Intim családi ünnep</h3><p>Meghitt hangulat, egyedi program és gondosan összeállított részletek.</p></div></article><article class="card"><div class="gallery-placeholder">Tematikus est</div><div class="gallery-body"><h3>Vendéglátóhelyi esemény</h3><p>Visszatérő közösségi programok és szezonális hangulat.</p></div></article><article class="card"><div class="gallery-placeholder">Személyes történet</div><div class="gallery-body"><h3>Évforduló</h3><p>Emlékezetes pillanatok egyedi, személyre szabott keretek között.</p></div></article></div></div></section>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Portfólió</h1>
+        <p>A TERA Event Studio portfóliója folyamatosan épül az új megbízásokkal és koncepciókkal. Amíg a referenciák feltöltése zajlik, nem jelenítünk meg kitalált vagy helykitöltő munkákat.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="card card-accent featured about-card">
+          <h2>Referenciáink hamarosan frissülnek</h2>
+          <p>Érdeklődj a korábbi munkákról, vagy kérj személyre szabott koncepciót a saját rendezvényedhez.</p>
+          <p><a class="btn" href="kapcsolat.html">Bemutatót vagy egyedi koncepciót kérek</a></p>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer><div class="container">© <span id="year"></span> TERA EVENT STUDIO. Minden jog fenntartva.</div></footer>
+
+  <footer>
+    <div class="container">© <span id="year"></span> TERA EVENT STUDIO. Minden jog fenntartva.</div>
+  </footer>
+
   <script>
-    document.getElementById("year").textContent=new Date().getFullYear();
-    const form=document.getElementById("contactForm");
-    if(form){form.addEventListener("submit",e=>{e.preventDefault();document.getElementById("statusMsg").textContent="Köszönjük az üzenetet! (Éles működéshez kapcsolj hozzá Formspree-t vagy saját backendet.)";form.reset();})}
+    document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
