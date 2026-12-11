@@ -25,9 +25,14 @@
           <article class="card"><h3>Hosszú távú együttműködés vendéglátóhelyeknek</h3><p>Folyamatos, hosszú távú rendezvényszervezői partnerség kávézóknak, éttermeknek és vendéglátóhelyeknek. Visszatérő tematikus estek, szezonális programok, kóstolók és közösségi események tervezése és koordinálása, amelyek növelik a vendégforgalmat és erősítik a hely törzsvendégkörét.</p></article>
         </div></div></section>
   </main>
-  <footer><div class="container">© <span id="year"></span> TERA EVENT STUDIO. Minden jog fenntartva. <a href="impresszum.pdf" target="_blank" rel="noopener">Impresszum</a></div></footer>
+  <footer><div class="container footer-content">
+    <p>© 2026 TERA Event Studio – Minden jog fenntartva.</p>
+    <nav class="footer-links" aria-label="Jogi tájékoztatók">
+      <a href="impresszum.pdf" target="_blank" rel="noopener">Impresszum</a>
+      <a href="adatkezelesi-tajekoztato.pdf" target="_blank" rel="noopener">Adatkezelési tájékoztató</a>
+    </nav>
+  </div></footer>
   <script>
-    document.getElementById("year").textContent=new Date().getFullYear();
     const form=document.getElementById("contactForm");
     if(form){form.addEventListener("submit",e=>{e.preventDefault();document.getElementById("statusMsg").textContent="Köszönjük az üzenetet! (Éles működéshez kapcsolj hozzá Formspree-t vagy saját backendet.)";form.reset();})}
   </script>
