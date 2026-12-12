@@ -614,6 +614,221 @@ footer{
 @media(prefers-reduced-motion:reduce){
   .occasion-chip,.contact-copy-button{transition:none}
 }
+.mini-tera-widget{
+  position:fixed;
+  z-index:1100;
+  right:max(16px,env(safe-area-inset-right,0px));
+  bottom:max(16px,env(safe-area-inset-bottom,0px));
+  font-family:inherit;
+}
+.mini-tera-widget.is-over-footer{display:none}
+.mini-tera-launcher{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  min-height:50px;
+  padding:0 18px;
+  border:1px solid rgba(255,255,255,.3);
+  border-radius:999px;
+  background:linear-gradient(135deg,#8b2d5c,#6d2346);
+  color:#fffaf7;
+  font:inherit;
+  font-size:.9rem;
+  font-weight:750;
+  box-shadow:0 9px 24px rgba(109,35,70,.3),inset 0 1px rgba(255,255,255,.18);
+  cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.mini-tera-launcher:hover{
+  transform:translateY(-2px);
+  background:linear-gradient(135deg,#9a3e6c,#702246);
+  box-shadow:0 12px 28px rgba(109,35,70,.34),inset 0 1px rgba(255,255,255,.2);
+}
+.mini-tera-launcher:focus-visible,.mini-tera-close:focus-visible,.mini-tera-quick-reply:focus-visible,.mini-tera-action:focus-visible{
+  outline:2px solid #d8b77c;
+  outline-offset:3px;
+}
+.mini-tera-launcher svg{
+  width:20px;
+  height:20px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.55;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.mini-tera-panel{
+  position:absolute;
+  right:0;
+  bottom:calc(100% + 12px);
+  display:flex;
+  flex-direction:column;
+  width:min(380px,calc(100vw - 32px));
+  max-height:min(620px,calc(100vh - 106px));
+  max-height:min(620px,calc(100dvh - 106px));
+  overflow:hidden;
+  border:1px solid rgba(139,45,92,.2);
+  border-radius:22px;
+  background:rgba(255,251,249,.98);
+  box-shadow:0 20px 55px rgba(68,31,49,.24),inset 0 1px rgba(255,255,255,.92);
+  -webkit-backdrop-filter:blur(16px);
+  backdrop-filter:blur(16px);
+}
+.mini-tera-panel[hidden]{display:none}
+.mini-tera-widget.is-footer-visible .mini-tera-panel{
+  position:fixed;
+  right:max(16px,env(safe-area-inset-right,0px));
+  bottom:calc(100vh - var(--mini-tera-footer-top) + 72px);
+  bottom:calc(100dvh - var(--mini-tera-footer-top) + 72px);
+  max-height:calc(var(--mini-tera-footer-top) - 84px);
+}
+.mini-tera-header{
+  display:flex;
+  flex:0 0 auto;
+  align-items:center;
+  gap:11px;
+  min-height:72px;
+  padding:12px 14px;
+  background:linear-gradient(120deg,#7e294f,#6d2346);
+  color:#fffaf7;
+}
+.mini-tera-avatar{
+  display:grid;
+  flex:0 0 40px;
+  place-items:center;
+  width:40px;
+  height:40px;
+  border:1px solid rgba(255,255,255,.42);
+  border-radius:50%;
+  background:rgba(255,255,255,.12);
+  color:#f4d9a8;
+  font-size:1.2rem;
+}
+.mini-tera-heading{display:grid;min-width:0;gap:2px}
+.mini-tera-heading strong{font-family:Georgia,"Times New Roman",serif;font-size:1.08rem;line-height:1.2}
+.mini-tera-heading>span{color:rgba(255,250,247,.76);font-size:.72rem;line-height:1.35}
+.mini-tera-close{
+  display:grid;
+  flex:0 0 36px;
+  place-items:center;
+  width:36px;
+  height:36px;
+  margin-left:auto;
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:50%;
+  background:rgba(255,255,255,.1);
+  color:#fffaf7;
+  font:inherit;
+  font-size:1.3rem;
+  line-height:1;
+  cursor:pointer;
+  transition:background-color .16s ease;
+}
+.mini-tera-close:hover{background:rgba(255,255,255,.2)}
+.mini-tera-messages{
+  display:flex;
+  flex:1 1 auto;
+  flex-direction:column;
+  gap:10px;
+  min-height:110px;
+  padding:15px 13px;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  background:
+    radial-gradient(ellipse at 0% 0%,rgba(255,246,225,.55),transparent 16rem),
+    linear-gradient(145deg,#fffaf7,#f9edf1);
+  scrollbar-color:#d6aebe transparent;
+  scrollbar-width:thin;
+}
+.mini-tera-message{
+  width:fit-content;
+  max-width:94%;
+  padding:10px 12px;
+  border:1px solid rgba(139,45,92,.1);
+  border-radius:15px 15px 15px 5px;
+  background:rgba(255,255,255,.9);
+  color:#49313d;
+  box-shadow:0 3px 10px rgba(109,35,70,.05);
+}
+.mini-tera-message p{margin:0;font-size:.86rem;line-height:1.55}
+.mini-tera-message--visitor{
+  align-self:flex-end;
+  border-color:transparent;
+  border-radius:15px 15px 5px 15px;
+  background:linear-gradient(135deg,#8b2d5c,#6d2346);
+  color:#fffaf7;
+}
+.mini-tera-action{
+  display:inline-flex;
+  align-items:center;
+  min-height:34px;
+  margin-top:9px;
+  padding:6px 11px;
+  border:1px solid rgba(109,35,70,.15);
+  border-radius:999px;
+  background:#f9e9ee;
+  color:#6d2346;
+  font-size:.78rem;
+  font-weight:750;
+  text-decoration:none;
+  transition:background-color .16s ease,border-color .16s ease;
+}
+.mini-tera-action:hover{border-color:rgba(109,35,70,.35);background:#f4dce5}
+.mini-tera-quick-replies{
+  display:grid;
+  flex:0 0 auto;
+  gap:6px;
+  max-height:188px;
+  padding:10px 12px 12px;
+  overflow-y:auto;
+  border-top:1px solid rgba(139,45,92,.12);
+  background:rgba(255,253,251,.96);
+  overscroll-behavior:contain;
+}
+.mini-tera-quick-reply{
+  min-height:36px;
+  padding:7px 10px;
+  border:1px solid rgba(139,45,92,.16);
+  border-radius:11px;
+  background:#fff;
+  color:#63364b;
+  font:inherit;
+  font-size:.78rem;
+  font-weight:650;
+  line-height:1.4;
+  text-align:left;
+  cursor:pointer;
+  transition:background-color .16s ease,border-color .16s ease,color .16s ease;
+}
+.mini-tera-quick-reply:hover{border-color:rgba(139,45,92,.4);background:#f9e9ee;color:#6d2346}
+@media(max-width:520px){
+  .mini-tera-widget{
+    right:max(12px,env(safe-area-inset-right,0px));
+    bottom:max(12px,env(safe-area-inset-bottom,0px));
+  }
+  .mini-tera-launcher{min-height:48px;padding:0 15px}
+  .mini-tera-panel{
+    right:-2px;
+    bottom:calc(100% + 10px);
+    width:calc(100vw - 24px);
+    max-height:calc(100vh - 92px);
+    max-height:calc(100dvh - 92px);
+    border-radius:19px;
+  }
+  .mini-tera-widget.is-footer-visible .mini-tera-panel{
+    right:max(12px,env(safe-area-inset-right,0px));
+    width:calc(100vw - 24px);
+    max-height:calc(var(--mini-tera-footer-top) - 84px);
+  }
+  .mini-tera-widget.is-footer-visible .mini-tera-messages{min-height:48px}
+  .mini-tera-widget.is-footer-visible .mini-tera-quick-replies{max-height:120px}
+  .mini-tera-messages{min-height:90px;padding:12px 10px}
+  .mini-tera-quick-replies{max-height:168px;padding:8px 10px 10px}
+}
+@media(prefers-reduced-motion:reduce){
+  .mini-tera-launcher,.mini-tera-close,.mini-tera-action,.mini-tera-quick-reply{transition:none}
+}
 .not-found-main{display:flex;flex:1}
 .not-found{
   display:grid;
