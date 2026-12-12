@@ -232,8 +232,8 @@ header{
   backdrop-filter:blur(16px);
 }
 .nav{
-  width:calc(100% - 48px);
-  max-width:1100px;
+  width:100%;
+  max-width:1280px;
   min-height:72px;
   padding:8px 12px 8px 18px;
   border:1px solid rgba(139,45,92,.18);
@@ -253,8 +253,8 @@ header{
   border:1px solid transparent;
   border-radius:999px;
   color:#563746;
-  font-size:.91rem;
-  font-weight:650;
+  font-size:1.0625rem;
+  font-weight:700;
   transition:color .22s ease,background .22s ease,border-color .22s ease,transform .22s ease,box-shadow .22s ease;
 }
 .nav-links a:hover{
@@ -271,6 +271,11 @@ header{
   box-shadow:0 6px 16px rgba(109,35,70,.22);
 }
 .nav-links a:focus-visible{outline:2px solid #b8844d;outline-offset:3px}
+@media(min-width:901px){
+  .nav>nav{flex:1;min-width:0;margin-left:clamp(24px,4vw,72px)}
+  .nav-links{width:100%;justify-content:space-between;gap:clamp(5px,.7vw,10px)}
+  .nav-links a{white-space:nowrap;padding-right:clamp(7px,.65vw,10px);padding-left:clamp(7px,.65vw,10px)}
+}
 .hero{padding-top:clamp(58px,8vw,100px);padding-bottom:clamp(60px,8vw,96px)}
 .hero.section--cream,
 .section--cream{
@@ -433,7 +438,7 @@ footer{
   header{padding:7px 0}
   .nav{width:calc(100% - 24px);padding:7px 10px 9px;border-radius:17px}
   .nav-links{gap:4px}
-  .nav-links a{min-height:40px;padding:7px 10px;font-size:.86rem}
+  .nav-links a{min-height:40px;padding:7px 10px;font-size:.9rem}
   .hero{padding-top:42px}
   .hero-copy h1{font-size:clamp(2.15rem,9vw,2.9rem)}
   .hero-visual::before{inset:10px -8px -8px 10px;border-radius:20px}
@@ -577,32 +582,6 @@ footer{
   stroke-width:1.7;
   stroke-linecap:round;
   stroke-linejoin:round;
-}
-@media(hover:hover) and (pointer:fine){
-  .has-custom-cursor,.has-custom-cursor *{cursor:none!important}
-  .has-custom-cursor input,.has-custom-cursor textarea{cursor:text!important}
-  .custom-cursor{
-    position:fixed;
-    z-index:10000;
-    top:0;
-    left:0;
-    width:20px;
-    height:20px;
-    border:1px solid rgba(109,35,70,.55);
-    border-radius:50%;
-    background:rgba(248,230,235,.35);
-    box-shadow:0 0 0 4px rgba(255,255,255,.34),0 3px 13px rgba(109,35,70,.18);
-    opacity:0;
-    pointer-events:none;
-    transition:width .18s ease,height .18s ease,opacity .18s ease,background-color .18s ease;
-    will-change:transform;
-  }
-  .custom-cursor.is-visible{opacity:1}
-  .custom-cursor.is-hovering{
-    width:34px;
-    height:34px;
-    background:rgba(168,71,114,.13);
-  }
 }
 @media(max-width:640px){
   .occasion-picker{padding:14px;border-radius:16px}
