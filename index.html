@@ -53,6 +53,19 @@
             <a class="btn" href="kapcsolat.html">Tervezzük meg együtt</a>
             <a class="btn btn-outline" href="portfolio.html">Portfólió megtekintése</a>
           </div>
+          <div class="occasion-picker" data-occasion-picker>
+            <p class="occasion-picker-label" id="occasion-picker-label">Milyen alkalomra tervezel?</p>
+            <div class="occasion-picker-options" role="group" aria-labelledby="occasion-picker-label">
+              <button class="occasion-chip is-selected" type="button" data-occasion="wedding" aria-pressed="true">Esküvő</button>
+              <button class="occasion-chip" type="button" data-occasion="business" aria-pressed="false">Céges rendezvény</button>
+              <button class="occasion-chip" type="button" data-occasion="private" aria-pressed="false">Magánrendezvény</button>
+              <button class="occasion-chip" type="button" data-occasion="venue" aria-pressed="false">Vendéglátóhelyi együttműködés</button>
+            </div>
+            <div class="occasion-picker-result">
+              <p data-occasion-recommendation aria-live="polite">Személyes tervezés, hogy a nagy nap minden részlete rólatok szóljon.</p>
+              <a class="occasion-picker-cta" data-occasion-cta href="arlista.html#quoteForm">Esküvői ajánlatot kérek <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
         </div>
         <figure class="hero-visual photo-frame" data-reveal>
           <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Világos, virágokkal díszített esküvői pillanat" width="900" height="1100" fetchpriority="high" decoding="async" />
