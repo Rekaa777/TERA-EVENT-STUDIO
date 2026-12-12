@@ -22,14 +22,12 @@
       form.setAttribute("aria-busy", "true");
 
       try {
-        const payload = Object.fromEntries(new FormData(form).entries());
         const response = await fetch(form.dataset.ajaxEndpoint, {
           method: "POST",
           headers: {
             Accept: "application/json",
-            "Content-Type": "application/json",
           },
-          body: JSON.stringify(payload),
+          body: new FormData(form),
         });
 
         let result;
@@ -49,8 +47,9 @@
       } catch (error) {
         console.error("FormSubmit submission failed:", error);
         status.className = "form-status is-error";
+        const detail = error instanceof Error ? ` (${error.message})` : "";
         status.textContent =
-          "Nem sikerült elküldeni az üzenetet. Kérjük, próbáld újra később, vagy írj a tera.eventstudio@gmail.com címre.";
+          `Nem sikerült elküldeni az üzenetet${detail}. Kérjük, próbáld újra később, vagy írj a tera.eventstudio@gmail.com címre.`;
       } finally {
         submitButton.disabled = false;
         form.removeAttribute("aria-busy");
