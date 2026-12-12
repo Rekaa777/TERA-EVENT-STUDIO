@@ -1,0 +1,15 @@
+{
+  "name": "tera-event-studio",
+  "version": "1.0.0",
+  "description": "TERA Event Studio website - Személyre szabott rendezvényszervezés",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": ["event-studio", "wedding-planning", "event-planning"],
+  "author": "TERA Event Studio",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.1.1"
+  }
+}
