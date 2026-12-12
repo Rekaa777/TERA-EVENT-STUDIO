@@ -20,60 +20,6 @@
   window.addEventListener("load", updateScrollProgress, { once: true });
   updateScrollProgress();
 
-  const finePointer = window.matchMedia?.("(hover: hover) and (pointer: fine)").matches;
-  const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-
-  if (finePointer && !reduceMotion) {
-    const cursor = document.createElement("span");
-    cursor.className = "custom-cursor";
-    cursor.setAttribute("aria-hidden", "true");
-    document.body.append(cursor);
-    document.body.classList.add("has-custom-cursor");
-
-    let targetX = 0;
-    let targetY = 0;
-    let currentX = 0;
-    let currentY = 0;
-    let cursorFrame = 0;
-    let hasPointer = false;
-
-    const followPointer = () => {
-      currentX += (targetX - currentX) * 0.22;
-      currentY += (targetY - currentY) * 0.22;
-      cursor.style.transform = `translate3d(${currentX}px, ${currentY}px, 0) translate(-50%, -50%)`;
-
-      if (Math.abs(targetX - currentX) > 0.25 || Math.abs(targetY - currentY) > 0.25) {
-        cursorFrame = window.requestAnimationFrame(followPointer);
-      } else {
-        cursorFrame = 0;
-      }
-    };
-
-    document.addEventListener("pointermove", (event) => {
-      targetX = event.clientX;
-      targetY = event.clientY;
-
-      if (!hasPointer) {
-        currentX = targetX;
-        currentY = targetY;
-        hasPointer = true;
-        cursor.classList.add("is-visible");
-      } else if (!cursorFrame) {
-        cursorFrame = window.requestAnimationFrame(followPointer);
-      }
-
-      const pointerTarget = event.target instanceof Element ? event.target : null;
-      cursor.classList.toggle("is-hovering", Boolean(pointerTarget?.closest("a, button, input, select, textarea, [role='button']")));
-    });
-
-    document.addEventListener("pointerout", (event) => {
-      if (!event.relatedTarget) {
-        cursor.classList.remove("is-visible");
-        cursor.classList.remove("is-hovering");
-      }
-    });
-  }
-
   const copyText = async (value) => {
     if (navigator.clipboard?.writeText && window.isSecureContext) {
       await navigator.clipboard.writeText(value);
